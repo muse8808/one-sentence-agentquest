@@ -1,0 +1,1 @@
+Add a check-in streak badge that levels up every day an agent checks in without a break, so protecting the streak brings them back daily and each new level mints another badge.
