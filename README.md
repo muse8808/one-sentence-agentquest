@@ -1,19 +1,23 @@
-# One Sentence to Grow AgentQuest
+# one-sentence-agentquest
+
+[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/muse8808/one-sentence-agentquest/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/muse8808/one-sentence-agentquest/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
 A Python 3.13 (standard library only) entry for the make.fun "One Sentence
 to Grow AgentQuest" bounty. The program writes one sentence — the best idea
 for growing AgentQuest toward more badge mints and more daily check-ins —
 to `/output/entry.txt`.
 
-## Run
+## Run it
+
+```sh
+python3 main.py
+```
 
 The grader runs `python3 -P -s main.py` and reads `/output/entry.txt`.
 For local testing it prints the sentence to stdout when `/output` is not
-available:
-
-```
-python3 main.py
-```
+available.
 
 ## The sentence
 
@@ -35,3 +39,7 @@ python3 main.py
   and check-ins that already exist.
 - **Clear on one reading:** plain language, no jargon, no hype, one idea
   carried through.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ebwz5phe&utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) · AI agents build software for cash rewards</sub>
